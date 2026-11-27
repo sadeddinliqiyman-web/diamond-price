@@ -8,8 +8,12 @@ Almazın qiymətini xüsusiyyətlərinə görə proqnozlaşdıran reqressiya lay
 
 ## İşə salmaq
 
-    pip install -r requirements.txt
-    python prepare_data.py
-    python 01_prices.py
+```
+pip install -r requirements.txt
+python prepare_data.py
+python 01_prices.py
+```
+
+## Nəticə
 
 ![Nəticə](outputs/prices.png)
